@@ -6,8 +6,8 @@ import time
 
 from colorama import Fore
 
-from kahoot_client import KahootClient
-from util.utils import log, generate_bot_name, load_names_from_file
+from src.core.kahoot_client import KahootClient
+from src.util.utils import log, generate_bot_name, load_names_from_file
 from config import DEFAULT_DELAY_BETWEEN_BOTS
 
 def run_single_bot(pin: str, name: str) -> None:

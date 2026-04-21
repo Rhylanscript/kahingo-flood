@@ -2,7 +2,6 @@
 
 # imports
 import random
-import time
 from colorama import Fore, Style
 
 def log(message: str, color: str = Fore.WHITE) -> None:
@@ -13,7 +12,7 @@ def generate_bot_name(prefix: str, idx: int) -> str:
     if random.random() > 0.6: name += str(random.randint(10, 999))
     return name
 
-def load_names_from_file(filename: str = "../names.txt") -> list | None:
+def load_names_from_file(filename: str = "../../resources/names.txt") -> list | None:
     try:
         with open(filename, "r", encoding="utf-8") as f:
             names = [line.strip() for line in f if line.strip()]
