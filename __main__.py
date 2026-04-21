@@ -4,8 +4,8 @@ import time
 
 from colorama import Fore
 
-from src.utils import log, load_names_from_file
-from src.bot import spawn_bots
+from util.utils import log, load_names_from_file
+from util.bot import spawn_bots
 from config import DEFAULT_PIN, DEFAULT_NUM_BOTS, DEFAULT_NAME_PREFIX
 
 def main() -> None:

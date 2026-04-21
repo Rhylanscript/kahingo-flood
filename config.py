@@ -1,8 +1,5 @@
 # config.py
 
-# import random for files
-import random
-
 # default settings 
 DEFAULT_PIN = ""
 DEFAULT_NUM_BOTS = 10

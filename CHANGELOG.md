@@ -20,6 +20,10 @@ Features that were deleted.
 # CHANGELOG
 A log of all changes made.
 
+## [1.0.1] — 2026-04-21
+### Changed
+- Refactored `bot.py` & `utils.py` to `src/util/`.
+
 ## [1.0.0] — 2026-04-21
 ### Added
 - Initial content commit 
